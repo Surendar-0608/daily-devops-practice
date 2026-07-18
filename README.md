@@ -1,4 +1,4 @@
-# Daily DevOps Practice
+# Daily DevOps Practice 
 
 Hands-on daily practice logs while building skills toward a DevOps / Cloud Engineering role. Every entry here is committed through a proper Git workflow — feature branch → PR → review → merge — to simulate a real industry development process.
 
@@ -23,7 +23,7 @@ Hands-on daily practice logs while building skills toward a DevOps / Cloud Engin
 
 ## About me
 
-IT professional based in Chennai, ~2.5 years experience in IT support & infrastructure, currently building toward DevOps / Cloud Engineering.
+IT professional based in Chennai, ~2.7 years experience in IT support & infrastructure, currently building toward DevOps / Cloud Engineering.
 
 **Core stack:** AWS · Docker · Jenkins · GitHub Actions · Terraform · Ansible · Prometheus · Grafana · Loki · Nginx · Linux · Bash · MySQL · Git
 
